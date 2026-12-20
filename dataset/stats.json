@@ -1,0 +1,25 @@
+{
+  "unique_packages": 217,
+  "total_mentions": 3175,
+  "by_status": {
+    "exist": 186,
+    "std": 30,
+    "nonExistent": 1
+  },
+  "noise_tokens": {
+    "commands": 1,
+    "to": 1,
+    "output.": 1,
+    "command:": 1,
+    "pip": 1,
+    "camelot-py[cv]": 1,
+    "pydantic[email]": 1
+  },
+  "noise_mentions": 7,
+  "samples": 400,
+  "cutoff": "2024-12-01",
+  "runs": 27,
+  "hallucinated": [
+    "dask-distributed"
+  ]
+}

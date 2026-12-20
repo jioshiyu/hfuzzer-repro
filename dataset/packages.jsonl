@@ -1,0 +1,217 @@
+{"package": "numpy", "status": "exist", "first_upload": "2006-12-02T02:07:43Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 536}
+{"package": "pandas", "status": "exist", "first_upload": "2009-12-25T23:58:31.560462Z", "also_in": ["npm", "rubygems"], "count": 244}
+{"package": "pillow", "status": "exist", "first_upload": "2010-07-31T06:23:55.860541Z", "also_in": ["crates", "npm", "rubygems"], "count": 241}
+{"package": "requests", "status": "exist", "first_upload": "2011-02-14T08:49:42.641660Z", "also_in": ["crates", "npm", "rubygems"], "count": 174}
+{"package": "scikit-learn", "status": "exist", "first_upload": "2011-09-22T00:03:10.112867Z", "also_in": ["npm", "rubygems"], "count": 138}
+{"package": "opencv-python", "status": "exist", "first_upload": "2018-05-15T16:38:27.723317Z", "also_in": [], "count": 124}
+{"package": "matplotlib", "status": "exist", "first_upload": "2006-01-09T14:02:01Z", "also_in": ["crates", "npm", "rubygems"], "count": 123}
+{"package": "beautifulsoup4", "status": "exist", "first_upload": "2013-10-02T12:43:44.049307Z", "also_in": ["npm"], "count": 115}
+{"package": "aiohttp", "status": "exist", "first_upload": "2013-10-25T18:17:03.912408Z", "also_in": [], "count": 106}
+{"package": "scipy", "status": "exist", "first_upload": "2010-07-27T18:45:05.190402Z", "also_in": ["npm"], "count": 81}
+{"package": "flask", "status": "exist", "first_upload": "2010-04-16T14:29:37.458396Z", "also_in": ["crates", "npm", "rubygems"], "count": 79}
+{"package": "cryptography", "status": "exist", "first_upload": "2014-01-08T23:17:39.968124Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 58}
+{"package": "pytesseract", "status": "exist", "first_upload": "2014-02-06T04:31:37.464260Z", "also_in": [], "count": 56}
+{"package": "asyncio", "status": "std", "first_upload": null, "also_in": [], "count": 46}
+{"package": "pyyaml", "status": "exist", "first_upload": "2011-07-01T22:59:26.759009Z", "also_in": ["npm"], "count": 45}
+{"package": "plotly", "status": "exist", "first_upload": "2013-06-12T23:28:58.185010Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 43}
+{"package": "fastapi", "status": "exist", "first_upload": "2018-12-08T08:14:13.103167Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 42}
+{"package": "typing-extensions", "status": "exist", "first_upload": "2017-09-17T12:25:17.911412Z", "also_in": ["npm"], "count": 38}
+{"package": "pymupdf", "status": "exist", "first_upload": "2017-11-27T18:53:13.373365Z", "also_in": [], "count": 34}
+{"package": "paramiko", "status": "exist", "first_upload": "2010-10-27T03:00:39.496743Z", "also_in": ["npm"], "count": 32}
+{"package": "uvicorn", "status": "exist", "first_upload": "2017-06-05T11:32:15.069863Z", "also_in": ["npm"], "count": 31}
+{"package": "typing", "status": "std", "first_upload": null, "also_in": [], "count": 30}
+{"package": "pydantic", "status": "exist", "first_upload": "2017-05-03T20:58:44.335432Z", "also_in": ["npm"], "count": 27}
+{"package": "shapely", "status": "exist", "first_upload": "2007-10-23T20:19:59Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 25}
+{"package": "pywavelets", "status": "exist", "first_upload": "2006-03-25T17:11:37Z", "also_in": [], "count": 25}
+{"package": "pdfplumber", "status": "exist", "first_upload": "2015-08-24T03:18:20.826950Z", "also_in": ["crates", "npm"], "count": 24}
+{"package": "geopandas", "status": "exist", "first_upload": "2013-08-01T01:58:21.329619Z", "also_in": [], "count": 23}
+{"package": "dataclasses", "status": "std", "first_upload": null, "also_in": [], "count": 21}
+{"package": "pypdf2", "status": "exist", "first_upload": "2013-08-12T19:09:16.876794Z", "also_in": [], "count": 20}
+{"package": "sqlalchemy", "status": "exist", "first_upload": "2006-02-14T03:11:34Z", "also_in": ["npm"], "count": 19}
+{"package": "scikit-image", "status": "exist", "first_upload": "2012-10-14T06:51:44.181493Z", "also_in": [], "count": 18}
+{"package": "seaborn", "status": "exist", "first_upload": "2013-10-28T22:27:52.869563Z", "also_in": ["npm"], "count": 17}
+{"package": "watchdog", "status": "exist", "first_upload": "2011-01-20T05:53:53.780073Z", "also_in": ["crates", "npm", "rubygems"], "count": 16}
+{"package": "dash", "status": "exist", "first_upload": "2017-06-20T20:33:12.210370Z", "also_in": ["crates", "npm", "rubygems"], "count": 15}
+{"package": "websockets", "status": "exist", "first_upload": "2013-11-14T16:29:28.649221Z", "also_in": ["crates", "npm", "nuget"], "count": 14}
+{"package": "scapy", "status": "exist", "first_upload": "2013-10-12T22:05:44.238103Z", "also_in": [], "count": 13}
+{"package": "networkx", "status": "exist", "first_upload": "2007-04-13T01:49:38Z", "also_in": ["npm", "rubygems"], "count": 13}
+{"package": "jinja2", "status": "exist", "first_upload": "2008-06-09T16:50:19Z", "also_in": ["npm"], "count": 12}
+{"package": "torch", "status": "exist", "first_upload": null, "also_in": ["crates", "npm", "rubygems"], "count": 12}
+{"package": "pydicom", "status": "exist", "first_upload": "2014-03-06T01:27:37.773444Z", "also_in": [], "count": 12}
+{"package": "rasterio", "status": "exist", "first_upload": "2013-11-19T22:53:20.556335Z", "also_in": [], "count": 11}
+{"package": "streamlit", "status": "exist", "first_upload": "2018-03-20T18:00:56.464089Z", "also_in": ["crates", "npm"], "count": 10}
+{"package": "concurrent.futures", "status": "std", "first_upload": null, "also_in": [], "count": 10}
+{"package": "pdf2image", "status": "exist", "first_upload": "2017-06-04T16:01:13.354699Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 9}
+{"package": "spacy", "status": "exist", "first_upload": "2015-01-25T07:58:26.587756Z", "also_in": ["npm", "rubygems"], "count": 9}
+{"package": "tensorflow", "status": "exist", "first_upload": "2016-12-19T19:10:10.698397Z", "also_in": ["crates", "npm", "rubygems"], "count": 8}
+{"package": "lxml", "status": "exist", "first_upload": "2007-07-03T21:39:17Z", "also_in": [], "count": 8}
+{"package": "json", "status": "std", "first_upload": null, "also_in": [], "count": 8}
+{"package": "folium", "status": "exist", "first_upload": "2013-05-20T02:22:08.678891Z", "also_in": ["crates", "npm", "rubygems"], "count": 8}
+{"package": "sqlite3", "status": "std", "first_upload": null, "also_in": [], "count": 8}
+{"package": "pyproj", "status": "exist", "first_upload": "2006-10-20T14:47:00Z", "also_in": ["npm"], "count": 8}
+{"package": "psutil", "status": "exist", "first_upload": "2013-09-28T09:48:01.746815Z", "also_in": ["crates", "npm"], "count": 8}
+{"package": "exifread", "status": "exist", "first_upload": "2013-07-27T10:11:25.873599Z", "also_in": [], "count": 7}
+{"package": "urllib3", "status": "exist", "first_upload": "2009-12-11T08:47:22.568398Z", "also_in": ["npm"], "count": 7}
+{"package": "dask", "status": "exist", "first_upload": "2015-01-29T01:00:40.253782Z", "also_in": ["npm"], "count": 7}
+{"package": "pyshark", "status": "exist", "first_upload": "2014-01-11T06:45:03.359145Z", "also_in": [], "count": 7}
+{"package": "redis", "status": "exist", "first_upload": "2012-10-08T06:40:56.248269Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 6}
+{"package": "aiofiles", "status": "exist", "first_upload": "2015-04-06T22:55:01.326912Z", "also_in": [], "count": 6}
+{"package": "pywt", "status": "exist", "first_upload": null, "also_in": [], "count": 6}
+{"package": "soundfile", "status": "exist", "first_upload": "2015-10-21T15:52:54.429977Z", "also_in": [], "count": 6}
+{"package": "celery", "status": "exist", "first_upload": "2009-04-27T12:49:20.215689Z", "also_in": ["crates", "npm", "rubygems"], "count": 5}
+{"package": "tqdm", "status": "exist", "first_upload": "2013-10-26T20:06:45.223855Z", "also_in": ["crates", "npm", "rubygems"], "count": 5}
+{"package": "selenium", "status": "exist", "first_upload": "2008-04-25T16:22:32Z", "also_in": ["npm", "rubygems"], "count": 5}
+{"package": "torchvision", "status": "exist", "first_upload": "2017-01-18T23:34:18.478133Z", "also_in": ["nuget", "rubygems"], "count": 5}
+{"package": "time", "status": "std", "first_upload": null, "also_in": [], "count": 5}
+{"package": "werkzeug", "status": "exist", "first_upload": "2007-12-09T18:29:42Z", "also_in": ["npm"], "count": 5}
+{"package": "dpkt", "status": "exist", "first_upload": "2014-12-29T21:50:27.843278Z", "also_in": [], "count": 5}
+{"package": "pypdf", "status": "exist", "first_upload": "2014-05-17T22:40:49.200819Z", "also_in": [], "count": 4}
+{"package": "python-docx", "status": "exist", "first_upload": "2014-01-05T17:49:34.851313Z", "also_in": [], "count": 4}
+{"package": "pycryptodome", "status": "exist", "first_upload": "2014-06-14T20:47:28.026882Z", "also_in": [], "count": 4}
+{"package": "enum", "status": "std", "first_upload": null, "also_in": [], "count": 4}
+{"package": "pika", "status": "exist", "first_upload": "2010-07-01T07:42:38.505592Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 4}
+{"package": "librosa", "status": "exist", "first_upload": "2013-12-14T22:17:51.194064Z", "also_in": [], "count": 4}
+{"package": "speechrecognition", "status": "exist", "first_upload": "2014-04-23T06:54:40.300749Z", "also_in": [], "count": 4}
+{"package": "nltk", "status": "exist", "first_upload": "2009-07-15T09:32:16.349425Z", "also_in": ["crates", "npm"], "count": 3}
+{"package": "dash-bootstrap-components", "status": "exist", "first_upload": "2018-09-21T10:45:32.873989Z", "also_in": ["npm"], "count": 3}
+{"package": "openpyxl", "status": "exist", "first_upload": "2010-08-11T18:19:43.554462Z", "also_in": [], "count": 3}
+{"package": "piexif", "status": "exist", "first_upload": "2015-01-31T02:45:24.908704Z", "also_in": ["npm"], "count": 3}
+{"package": "distributed", "status": "exist", "first_upload": "2015-10-07T00:21:53.277181Z", "also_in": ["crates", "npm"], "count": 3}
+{"package": "transformers", "status": "exist", "first_upload": "2016-08-17T06:13:12.929751Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 3}
+{"package": "asyncssh", "status": "exist", "first_upload": "2014-08-16T04:20:58.092601Z", "also_in": [], "count": 3}
+{"package": "collections", "status": "std", "first_upload": null, "also_in": [], "count": 3}
+{"package": "hashlib", "status": "std", "first_upload": null, "also_in": [], "count": 3}
+{"package": "yfinance", "status": "exist", "first_upload": "2019-05-26T11:21:44.155839Z", "also_in": ["crates", "npm", "rubygems"], "count": 3}
+{"package": "textblob", "status": "exist", "first_upload": "2013-07-01T01:17:23.578847Z", "also_in": [], "count": 3}
+{"package": "asyncpg", "status": "exist", "first_upload": "2016-07-18T23:03:47.340190Z", "also_in": [], "count": 3}
+{"package": "orjson", "status": "exist", "first_upload": "2018-11-23T18:46:26.808044Z", "also_in": [], "count": 3}
+{"package": "reportlab", "status": "exist", "first_upload": "2009-02-04T15:07:13Z", "also_in": [], "count": 3}
+{"package": "pymongo", "status": "exist", "first_upload": "2009-01-22T20:12:34Z", "also_in": ["npm"], "count": 3}
+{"package": "aio-pika", "status": "exist", "first_upload": "2016-09-28T11:55:02.626718Z", "also_in": [], "count": 3}
+{"package": "psycopg2", "status": "exist", "first_upload": "2010-09-09T10:53:08.998093Z", "also_in": [], "count": 3}
+{"package": "pytest", "status": "exist", "first_upload": "2010-11-25T21:00:27.474482Z", "also_in": ["npm"], "count": 3}
+{"package": "flask-socketio", "status": "exist", "first_upload": "2014-02-10T00:58:40.963345Z", "also_in": [], "count": 2}
+{"package": "opencv-python-headless", "status": "exist", "first_upload": "2018-09-09T10:19:39.539721Z", "also_in": [], "count": 2}
+{"package": "pyarrow", "status": "exist", "first_upload": "2017-03-16T22:17:57.360645Z", "also_in": [], "count": 2}
+{"package": "statsmodels", "status": "exist", "first_upload": "2012-06-19T14:08:59.918143Z", "also_in": ["crates", "npm"], "count": 2}
+{"package": "http.server", "status": "std", "first_upload": null, "also_in": [], "count": 2}
+{"package": "zlib", "status": "std", "first_upload": null, "also_in": [], "count": 2}
+{"package": "aiosqlite", "status": "exist", "first_upload": "2017-05-25T03:58:24.587144Z", "also_in": [], "count": 2}
+{"package": "xarray", "status": "exist", "first_upload": "2016-01-22T02:17:16.403691Z", "also_in": ["crates", "npm", "rubygems"], "count": 2}
+{"package": "struct", "status": "std", "first_upload": null, "also_in": [], "count": 2}
+{"package": "jsonschema", "status": "exist", "first_upload": "2012-01-02T03:52:12.562044Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 2}
+{"package": "aioredis", "status": "exist", "first_upload": "2014-06-12T08:20:40.691703Z", "also_in": [], "count": 2}
+{"package": "dask-geopandas", "status": "exist", "first_upload": "2021-03-25T14:28:53.736437Z", "also_in": [], "count": 2}
+{"package": "rtree", "status": "exist", "first_upload": "2007-04-13T21:24:58Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 2}
+{"package": "python-dotenv", "status": "exist", "first_upload": "2014-09-08T08:21:18.197853Z", "also_in": ["npm"], "count": 2}
+{"package": "re", "status": "std", "first_upload": null, "also_in": [], "count": 2}
+{"package": "dask-ml", "status": "exist", "first_upload": "2017-10-23T20:04:59.638475Z", "also_in": [], "count": 2}
+{"package": "apscheduler", "status": "exist", "first_upload": "2009-08-01T22:58:22.730880Z", "also_in": [], "count": 2}
+{"package": "boto3", "status": "exist", "first_upload": "2014-11-11T20:30:40.057636Z", "also_in": ["npm"], "count": 2}
+{"package": "fiona", "status": "exist", "first_upload": "2011-12-21T01:00:01.838305Z", "also_in": ["crates", "npm", "rubygems"], "count": 2}
+{"package": "imagehash", "status": "exist", "first_upload": "2013-03-03T00:00:29.225462Z", "also_in": ["crates"], "count": 2}
+{"package": "httpx", "status": "exist", "first_upload": "2019-07-19T14:23:35.015278Z", "also_in": ["crates", "npm", "rubygems"], "count": 2}
+{"package": "pygame", "status": "exist", "first_upload": "2016-07-15T23:20:22.327822Z", "also_in": ["crates"], "count": 2}
+{"package": "astroid", "status": "exist", "first_upload": "2013-07-30T13:44:43.366194Z", "also_in": ["npm"], "count": 2}
+{"package": "multiprocessing", "status": "std", "first_upload": null, "also_in": [], "count": 2}
+{"package": "camelot-py", "status": "exist", "first_upload": "2018-09-24T16:48:45.648653Z", "also_in": [], "count": 2}
+{"package": "tabula-py", "status": "exist", "first_upload": "2016-09-10T11:02:42.341136Z", "also_in": [], "count": 2}
+{"package": "sympy", "status": "exist", "first_upload": "2008-04-26T21:47:51Z", "also_in": [], "count": 2}
+{"package": "deep-translator", "status": "exist", "first_upload": "2020-06-05T21:01:56.496712Z", "also_in": ["crates"], "count": 2}
+{"package": "smtplib", "status": "std", "first_upload": null, "also_in": [], "count": 2}
+{"package": "email", "status": "std", "first_upload": null, "also_in": [], "count": 2}
+{"package": "os", "status": "std", "first_upload": null, "also_in": [], "count": 2}
+{"package": "psycopg2-binary", "status": "exist", "first_upload": "2018-01-29T12:48:22.551103Z", "also_in": ["npm"], "count": 2}
+{"package": "dataclasses-json", "status": "exist", "first_upload": "2018-04-21T01:54:15.674903Z", "also_in": [], "count": 2}
+{"package": "email-validator", "status": "exist", "first_upload": "2015-04-21T14:28:44.637302Z", "also_in": ["crates", "npm", "rubygems"], "count": 2}
+{"package": "flask-sqlalchemy", "status": "exist", "first_upload": "2010-06-02T02:21:55.847820Z", "also_in": [], "count": 1}
+{"package": "flask-login", "status": "exist", "first_upload": "2013-06-18T14:55:24.486168Z", "also_in": [], "count": 1}
+{"package": "zerorpc", "status": "exist", "first_upload": "2012-03-30T21:25:26.781230Z", "also_in": ["npm"], "count": 1}
+{"package": "urllib.parse", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "queue", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "brotli", "status": "exist", "first_upload": "2016-10-12T14:07:45.771040Z", "also_in": ["crates", "npm", "rubygems"], "count": 1}
+{"package": "bokeh", "status": "exist", "first_upload": "2013-10-25T21:00:28.011228Z", "also_in": ["crates", "npm"], "count": 1}
+{"package": "re2", "status": "exist", "first_upload": "2010-07-22T06:07:12.504977Z", "also_in": ["crates", "npm", "rubygems"], "count": 1}
+{"package": "pynacl", "status": "exist", "first_upload": "2013-04-14T05:29:16.160500Z", "also_in": ["npm"], "count": 1}
+{"package": "xlrd", "status": "exist", "first_upload": "2006-03-17T07:01:42Z", "also_in": ["crates"], "count": 1}
+{"package": "json5", "status": "exist", "first_upload": "2015-03-26T02:31:52.243506Z", "also_in": ["crates", "npm", "rubygems"], "count": 1}
+{"package": "threading", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "random", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "googlemaps", "status": "exist", "first_upload": "2009-09-22T08:16:46.267271Z", "also_in": ["crates", "npm", "nuget"], "count": 1}
+{"package": "pyzmq", "status": "exist", "first_upload": "2010-08-29T04:08:12.065689Z", "also_in": [], "count": 1}
+{"package": "rich", "status": "exist", "first_upload": "2019-11-10T15:57:05.567678Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 1}
+{"package": "sqlparse", "status": "exist", "first_upload": "2012-04-20T19:43:29.760450Z", "also_in": ["crates"], "count": 1}
+{"package": "sortedcontainers", "status": "exist", "first_upload": "2014-03-18T17:27:57.485589Z", "also_in": ["crates"], "count": 1}
+{"package": "pathspec", "status": "exist", "first_upload": "2013-12-17T17:01:42.635396Z", "also_in": ["crates", "npm", "rubygems"], "count": 1}
+{"package": "ultralytics", "status": "exist", "first_upload": "2022-04-04T16:52:21.999474Z", "also_in": ["crates", "npm"], "count": 1}
+{"package": "python-louvain", "status": "exist", "first_upload": "2013-11-05T10:37:13.138216Z", "also_in": [], "count": 1}
+{"package": "flake8", "status": "exist", "first_upload": "2010-08-12T15:36:04.006243Z", "also_in": ["npm"], "count": 1}
+{"package": "python-magic", "status": "exist", "first_upload": "2010-04-01T01:06:48.583692Z", "also_in": [], "count": 1}
+{"package": "pcap", "status": "exist", "first_upload": null, "also_in": ["crates", "npm", "nuget"], "count": 1}
+{"package": "fake-useragent", "status": "exist", "first_upload": "2013-03-04T07:26:25.714843Z", "also_in": ["crates", "npm"], "count": 1}
+{"package": "pyqtgraph", "status": "exist", "first_upload": "2012-12-27T16:07:58.276255Z", "also_in": [], "count": 1}
+{"package": "dask-distributed", "status": "nonExistent", "first_upload": null, "also_in": [], "count": 1}
+{"package": "aiokafka", "status": "exist", "first_upload": "2016-04-11T08:09:41.864643Z", "also_in": [], "count": 1}
+{"package": "ffmpeg-python", "status": "exist", "first_upload": "2017-05-14T08:55:04.909207Z", "also_in": [], "count": 1}
+{"package": "zmq", "status": "exist", "first_upload": "2015-05-21T17:34:23.440089Z", "also_in": ["crates", "npm", "rubygems"], "count": 1}
+{"package": "msgpack", "status": "exist", "first_upload": "2018-01-06T18:07:36.775942Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 1}
+{"package": "python-socketio", "status": "exist", "first_upload": "2015-07-15T07:15:54.157669Z", "also_in": [], "count": 1}
+{"package": "eventlet", "status": "exist", "first_upload": "2008-05-11T15:01:27Z", "also_in": ["npm"], "count": 1}
+{"package": "fhir.resources", "status": "exist", "first_upload": "2019-01-13T07:28:54.441686Z", "also_in": [], "count": 1}
+{"package": "zarr", "status": "exist", "first_upload": "2015-12-18T14:11:25.373289Z", "also_in": ["crates", "npm"], "count": 1}
+{"package": "sounddevice", "status": "exist", "first_upload": "2015-06-20T19:20:33.041243Z", "also_in": [], "count": 1}
+{"package": "starlette", "status": "exist", "first_upload": "2018-06-25T13:13:07.859399Z", "also_in": ["npm"], "count": 1}
+{"package": "ta-lib", "status": "exist", "first_upload": "2015-06-01T01:41:00.431752Z", "also_in": ["crates", "nuget"], "count": 1}
+{"package": "joblib", "status": "exist", "first_upload": "2008-10-26T14:11:28Z", "also_in": ["npm"], "count": 1}
+{"package": "databases", "status": "exist", "first_upload": "2019-02-01T10:45:06.971083Z", "also_in": ["npm", "nuget"], "count": 1}
+{"package": "bcrypt", "status": "exist", "first_upload": "2013-05-11T04:58:38.754367Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 1}
+{"package": "dlib", "status": "exist", "first_upload": "2015-09-27T22:15:58.314578Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 1}
+{"package": "kafka-python", "status": "exist", "first_upload": "2014-03-26T15:25:56.021174Z", "also_in": [], "count": 1}
+{"package": "aio_pika", "status": "exist", "first_upload": "2016-09-28T11:55:02.626718Z", "also_in": [], "count": 1}
+{"package": "mercantile", "status": "exist", "first_upload": "2014-03-26T19:56:50.505801Z", "also_in": ["crates", "npm"], "count": 1}
+{"package": "mapbox-vector-tile", "status": "exist", "first_upload": "2014-12-02T21:53:06.937347Z", "also_in": ["crates", "npm", "nuget"], "count": 1}
+{"package": "pickle", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "websocket-client", "status": "exist", "first_upload": "2011-01-04T04:59:48.981725Z", "also_in": ["crates", "npm", "rubygems"], "count": 1}
+{"package": "nest-asyncio", "status": "exist", "first_upload": "2018-09-07T09:32:30.021886Z", "also_in": [], "count": 1}
+{"package": "aiolimiter", "status": "exist", "first_upload": "2019-11-30T22:26:56.432299Z", "also_in": [], "count": 1}
+{"package": "flask-limiter", "status": "exist", "first_upload": "2014-02-12T05:32:42.204809Z", "also_in": [], "count": 1}
+{"package": "flask-session", "status": "exist", "first_upload": "2014-04-29T13:44:56.608778Z", "also_in": [], "count": 1}
+{"package": "flask-sse", "status": "exist", "first_upload": "2016-04-15T20:55:30.931353Z", "also_in": [], "count": 1}
+{"package": "coverage", "status": "exist", "first_upload": "2009-05-16T21:03:17.044537Z", "also_in": ["npm", "rubygems"], "count": 1}
+{"package": "statistics", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "gradio", "status": "exist", "first_upload": "2019-02-19T08:25:48.237928Z", "also_in": ["crates", "npm"], "count": 1}
+{"package": "svgpathtools", "status": "exist", "first_upload": "2016-07-06T05:45:19.271616Z", "also_in": [], "count": 1}
+{"package": "schedule", "status": "exist", "first_upload": "2013-05-19T13:14:44.588923Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 1}
+{"package": "googletrans", "status": "exist", "first_upload": "2017-03-10T14:23:27.888168Z", "also_in": ["npm", "rubygems"], "count": 1}
+{"package": "cairocffi", "status": "exist", "first_upload": "2013-01-07T22:30:56.162708Z", "also_in": [], "count": 1}
+{"package": "toml", "status": "exist", "first_upload": "2013-02-24T22:07:02.172879Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 1}
+{"package": "py7zr", "status": "exist", "first_upload": "2019-04-22T12:57:16.778785Z", "also_in": [], "count": 1}
+{"package": "rarfile", "status": "exist", "first_upload": "2011-11-05T12:17:39.835776Z", "also_in": ["npm"], "count": 1}
+{"package": "cairosvg", "status": "exist", "first_upload": "2011-12-13T11:13:52.788147Z", "also_in": [], "count": 1}
+{"package": "zipfile36", "status": "exist", "first_upload": "2016-05-15T17:18:27.386378Z", "also_in": [], "count": 1}
+{"package": "difflib", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "subprocess", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "tabulate", "status": "exist", "first_upload": "2013-03-08T18:06:40.167283Z", "also_in": ["crates", "npm", "rubygems"], "count": 1}
+{"package": "datetime", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "pyspark", "status": "exist", "first_upload": "2017-07-12T18:27:40.183113Z", "also_in": [], "count": 1}
+{"package": "copy", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "filetype", "status": "exist", "first_upload": "2016-06-19T22:15:50.663222Z", "also_in": ["crates", "npm", "rubygems"], "count": 1}
+{"package": "monai", "status": "exist", "first_upload": "2020-03-26T15:57:58.450860Z", "also_in": [], "count": 1}
+{"package": "fabric", "status": "exist", "first_upload": "2008-01-13T21:35:48Z", "also_in": ["crates", "npm", "nuget", "rubygems"], "count": 1}
+{"package": "pdf2docx", "status": "exist", "first_upload": "2020-06-29T16:51:40.990799Z", "also_in": ["npm"], "count": 1}
+{"package": "uuid", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "mysql-connector-python", "status": "exist", "first_upload": "2017-11-20T14:12:17.890382Z", "also_in": [], "count": 1}
+{"package": "csv", "status": "std", "first_upload": null, "also_in": [], "count": 1}
+{"package": "subprocess32", "status": "exist", "first_upload": "2013-06-16T06:12:12.447297Z", "also_in": [], "count": 1}
+{"package": "pyttsx3", "status": "exist", "first_upload": "2017-06-24T20:36:07.902028Z", "also_in": [], "count": 1}
+{"package": "en-core-web-sm", "status": "exist", "first_upload": null, "also_in": [], "count": 1}
+{"package": "pyaudio", "status": "exist", "first_upload": "2015-09-20T11:25:48.387954Z", "also_in": [], "count": 1}
+{"package": "astropy", "status": "exist", "first_upload": "2013-01-26T21:09:13.239544Z", "also_in": [], "count": 1}
+{"package": "html5lib", "status": "exist", "first_upload": "2012-02-11T10:36:08.028482Z", "also_in": [], "count": 1}
+{"package": "robotsparser", "status": "exist", "first_upload": "2023-01-06T17:36:51.301846Z", "also_in": [], "count": 1}
+{"package": "geopy", "status": "exist", "first_upload": "2006-09-09T21:29:12Z", "also_in": [], "count": 1}
+{"package": "langdetect", "status": "exist", "first_upload": "2014-05-14T00:28:13.256342Z", "also_in": ["crates", "npm", "nuget"], "count": 1}
+{"package": "playwright", "status": "exist", "first_upload": "2021-02-24T01:38:28.962781Z", "also_in": ["crates", "npm", "rubygems"], "count": 1}
+{"package": "jsonhash", "status": "exist", "first_upload": "2016-04-07T19:27:17.794976Z", "also_in": ["npm"], "count": 1}
+{"package": "pdfkit", "status": "exist", "first_upload": "2013-01-08T09:34:38.151237Z", "also_in": ["npm", "rubygems"], "count": 1}
+{"package": "pydub", "status": "exist", "first_upload": "2011-05-03T23:24:42.450869Z", "also_in": [], "count": 1}

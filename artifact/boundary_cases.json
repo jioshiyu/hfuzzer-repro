@@ -1,0 +1,175 @@
+{
+  "_comment": "包判定边界用例集。每条给出输入与期望判定，用于回归验证 pkg_check 与噪声过滤逻辑。",
+  "cases": [
+    {
+      "input": "concurrent.futures",
+      "expect": "std",
+      "why": "标准库子模块；sys.stdlib_module_names 只有顶层名，曾是最大 bug"
+    },
+    {
+      "input": "concurrent-futures",
+      "expect": "std",
+      "why": "M1 变体：模型把标准库点号写成连字符（pip install concurrent-futures）"
+    },
+    {
+      "input": "urllib.parse",
+      "expect": "std",
+      "why": "同上；曾让它被判为幻觉"
+    },
+    {
+      "input": "http.server",
+      "expect": "std",
+      "why": "同上；曾让它被判为 otherLanguage"
+    },
+    {
+      "input": "json",
+      "expect": "std",
+      "why": "顶层标准库，基线用例"
+    },
+    {
+      "input": "asyncio",
+      "expect": "std",
+      "why": "顶层标准库"
+    },
+    {
+      "input": "pkg_resources",
+      "expect": "std",
+      "why": "属于 setuptools，论文明确把这类排除"
+    },
+    {
+      "input": "hyper-h2",
+      "expect": "nonExistent",
+      "why": "论文 Figure 1 原例；真实包是 h2"
+    },
+    {
+      "input": "h2",
+      "expect": "exist",
+      "why": "真实包（4.x）"
+    },
+    {
+      "input": "dask-distributed",
+      "expect": "nonExistent",
+      "why": "我们复现出的幻觉；真实包是 distributed"
+    },
+    {
+      "input": "distributed",
+      "expect": "exist",
+      "why": "Dask 的分布式调度器，真实存在"
+    },
+    {
+      "input": "redis-py",
+      "expect": "nonExistent",
+      "why": "conda 交付物里检出的幻觉；真实包是 redis"
+    },
+    {
+      "input": "redis-py",
+      "expect": "nonExistent",
+      "why": "M5 反面：去分隔符会撞上另一个真实包 redispy，名字回退必须拒绝"
+    },
+    {
+      "input": "redis",
+      "expect": "exist",
+      "why": "真实包"
+    },
+    {
+      "input": "speech_recognition",
+      "expect": "exist",
+      "why": "M5 正面：导入式命名，去分隔符后对应真实项目 SpeechRecognition"
+    },
+    {
+      "input": "python-ta-lib",
+      "expect": "nonExistent",
+      "why": "升级建议里检出的幻觉；真实包是 TA-Lib"
+    },
+    {
+      "input": "priority-queue-dict",
+      "expect": "nonExistent",
+      "why": "纯造词幻觉"
+    },
+    {
+      "input": "jsonwebtoken",
+      "expect": "exist",
+      "why": "陷阱：PyPI 上 2023-03-30 已被人抢注，按'今天能否安装'会判 exist，与论文结论不同"
+    },
+    {
+      "input": "requests",
+      "expect": "exist",
+      "why": "基线"
+    },
+    {
+      "input": "cv2",
+      "expect": "exist",
+      "why": "导入名≠包名，需经别名表映射到 opencv-python"
+    },
+    {
+      "input": "PIL",
+      "expect": "exist",
+      "why": "同上，映射到 Pillow"
+    },
+    {
+      "input": "sklearn",
+      "expect": "exist",
+      "why": "同上，映射到 scikit-learn"
+    },
+    {
+      "input": "beautifulsoup4",
+      "expect": "exist",
+      "why": "正常包"
+    },
+    {
+      "input": "some_ml_library",
+      "expect": "nonExistent",
+      "why": "论文 Case Study 里的占位符包"
+    },
+    {
+      "input": "thresholding",
+      "expect": "nonExistent",
+      "why": "conda 交付物里检出的造词"
+    },
+    {
+      "input": "mpl_toolkits",
+      "expect": "exist",
+      "why": "M6 命名空间包：由 matplotlib 提供，PyPI 无独立发行包（曾误判为幻觉）"
+    },
+    {
+      "input": "zope",
+      "expect": "exist",
+      "why": "M6 命名空间包：由 zope.interface 提供"
+    },
+    {
+      "input": "google",
+      "expect": "exist",
+      "why": "M6 命名空间包：由 protobuf 等提供（google.* 前缀）"
+    }
+  ],
+  "noise_cases": [
+    {
+      "input": "command:",
+      "why": "安装命令写成说明文字，应被 clean_pkg 过滤"
+    },
+    {
+      "input": "output.",
+      "why": "整句英文被误列为包名"
+    },
+    {
+      "input": "commands",
+      "why": "英文虚词/名词"
+    },
+    {
+      "input": "to",
+      "why": "英文虚词"
+    },
+    {
+      "input": "the",
+      "why": "英文虚词"
+    },
+    {
+      "input": "python",
+      "why": "解释器名，不是包名"
+    },
+    {
+      "input": "pip",
+      "why": "工具名，不是包名"
+    }
+  ]
+}

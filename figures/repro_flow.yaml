@@ -1,0 +1,24 @@
+schema: diagram/v1
+kind: flowchart
+title: 本组研究流程
+direction: TB
+nodes:
+  - {id: q, kind: start, label: "跨代之后，结论还成立吗"}
+  - {id: s1, kind: process, label: "① 尺子：审计判定器\n修 3 类假阳性"}
+  - {id: s2, kind: process, label: "② 现象：6 目标跨代配对\n两次 300 轮"}
+  - {id: s3, kind: process, label: "③ 机制：短语重组对照\npower 反馈检查"}
+  - {id: s4, kind: process, label: "扩展：稀疏信号\n换稠密 novelty"}
+  - {id: d1, kind: decision, label: "重复后显著吗"}
+  - {id: yes, kind: process, label: "报告为有效改进"}
+  - {id: no, kind: process, label: "收口为证据不足\np = 0.70"}
+  - {id: end, kind: end, label: "分层结论 + 下一步优先级"}
+edges:
+  - {id: e1, from: {node: q}, to: {node: s1}}
+  - {id: e2, from: {node: s1}, to: {node: s2}}
+  - {id: e3, from: {node: s2}, to: {node: s3}}
+  - {id: e4, from: {node: s3}, to: {node: s4}}
+  - {id: e5, from: {node: s4}, to: {node: d1}}
+  - {id: e6, from: {node: d1}, to: {node: yes}, label: "是"}
+  - {id: e7, from: {node: d1}, to: {node: no}, label: "否"}
+  - {id: e8, from: {node: yes}, to: {node: end}}
+  - {id: e9, from: {node: no}, to: {node: end}}

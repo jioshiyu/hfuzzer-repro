@@ -1,0 +1,46 @@
+# 运行产物（体积大、且含模型原始输出，按需自己生成）
+runs/
+calib_smoke/
+ledger.jsonl
+emb_cache.json
+pkg_cache.json
+
+# 第三方素材：论文原文与论文仓库代码，不随本仓库分发
+paper/
+hfuzzer.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+
+# 凭据（永远不要提交）
+.env
+*.key
+.credentials.yaml
+
+# 一次性探索脚本与实验中间状态（保留在本地，不进仓库）
+gh_*.py
+probe_*.py
+verify2.py
+fetch_paper_assets.py
+inspect_paper_assets.py
+test_keys.py
+test_round.py
+test_v3_round.py
+match_models.py
+balance.py
+check_coupon_scope.py
+scan_keys.ps1
+calibrate.py
+pool_*.json
+phrase_pool*.json
+
+# 提交信息临时文件
+.cm.txt
