@@ -6,7 +6,7 @@
 > 对 ASE 2025（CCF‑A）论文 **HFuzzer: Testing Large Language Models for Package Hallucinations via Phrase-based Fuzzing** 的工程复现、跨代检验与方法学审计。
 >
 > 一句话结论：**机制可复现，现象只是部分可复现**——论文同代的 DeepSeek‑V3 仍能测出包幻觉（1/501），
-> 2026 年的三个模型一个都没有（0/736）；同时我们发现论文的多样性指标在此类数据上会退化。
+> F1 因子实验的 2026 年三个目标模型当时都没有检出（0/736）；其中 qwen3.7‑flash 在换种子重复时出现过 1 例（1/657，见下文主实验），同时我们发现论文的多样性指标在此类数据上会退化。
 
 ---
 
